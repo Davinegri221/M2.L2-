@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Página sobre Axolotes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+    <div id="JFWebsiteWidget-019f519cfe1870008788c231129a2cf7db27"></div>
+    <script src="https://www.jotform.com/website-widgets/embed/019f519cfe1870008788c231129a2cf7db27"></script>
+
+    <h1>Axolote Detalhes básicos</h1>
+    <p>Axolotes possuem a capacidade impressionante de regenerar membros, músculos, nervos, medula espinhal, coração e até partes do cérebro sem deixar cicatrizes.</p>
+    <p>Axolotes podem variar de 30 a 45 cm de comprimento e pesar entre 60 e 230 g</p>
+    <p>Suas cores incluem rosa, branco, marrom, preto, verde e albino, sendo que os albinos são mais comuns em cativeiro.</p>
+    <p>Eles possuem olhos sem pálpebras, conferindo uma expressão sempre alerta</p>
+
+    <h2>Axolote curiosidades!</h2>
+    <ul>
+        <li>O nome “axolote” vem do náuatle e significa “monstro da água”, e também é uma homenagem ao deus asteca Xolotl, ligado ao fogo e à iluminação</li>
+        <li>Na mitologia mexicana, acredita-se que o axolote seja a reencarnação dessa divindade. Ele é considerado patrimônio mundial pela Unesco e símbolo da Cidade do México</li>     
+        <li>Seu genoma é 10 vezes maior que o humano, o que contribui para suas habilidades regenerativas, como havia comentado acima</li>
+        <li>O axolote é um animal sempre jovem, mantendo traços larvais e comportamento aquático durante toda a vida</li>
+    </ul>
+
+    <img src="https://www.mundoecologia.com.br/wp-content/uploads/2020/02/Axolote-3.jpg" alt="Axolote" width="400" height="250">
+
+    <hr style="margin: 30px 0; border: 1px solid #f8bbd0;">
+
+    <div style="text-align: center; font-family: sans-serif; padding: 20px; background-color: #fce4ec; border-radius: 10px; margin-bottom: 20px; border: 2px solid #f8bbd0;">
+        <h3 style="color: #d81b60;">Cuide do seu Axolote Virtual 🫧</h3>
+        <p id="status" style="font-size: 40px; margin: 10px 0;">😴</p>
+        <button onclick="alimentar()" style="background-color: #ff80ab; color: white; border: none; padding: 10px 20px; border-radius: 20px; cursor: pointer; font-weight: bold;">Dar comida 🪱</button>
+        <p style="color: #555;">Comidas dadas: <span id="total" style="font-weight: bold;">0</span></p>
+    </div>
+
+    <script>
+        let cliques = 0;
+
+        function alimentar() {
+            cliques = cliques + 1;
+            document.getElementById("total").innerText = cliques;
+            document.getElementById("status").innerText = "😋";
+
+            setTimeout(function() {
+                document.getElementById("status").innerText = "😊";
+            }, 1000);
+        } 
+    </script>
+    
+    <div style="display: inline-block; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+  <iframe 
+    src="https://clockzone.net/embed/clock?locale=pt-BR&theme=dark&format=24&font=Impact&scale=80&showDate=true&showTimezone=true&transparent=true"
+    width="400" 
+    height="220" 
+    style="border: none; border-radius: 8px; display: block;"
+  ></iframe>
+  <div style="text-align: center; margin-top: 4px; opacity: 0.7;">
+    <a href="https://clockzone.net" target="_blank" style="font-size: 11px; color: #666; text-decoration: none;">
+      ⏰ Powered by ClockZone
+    </a>
+  </div>
+</div>
+
+</body>
+</html>

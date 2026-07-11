@@ -1,0 +1,17 @@
+body {
+    font-family: Comic,  sans-serif; /* Font family */
+    font-size: 18px; /* O tamanho da fonte principal<p></p> tag  */
+    background-color:  #0e2570; /* A cor do plano de fundo da página */
+    color: #ffffff; /* A cor do texto */ 
+}
+h1 {
+    color: #d613d3; /* A cor do cabeçalho */
+    font-size: 34px; /* A cor da fonte do cabeçalho */
+    font-family: Georgia, serif; /* A font usada no cabeçalho*/
+    animation: color-change 3s infinite;
+}
+@keyframes color-change {
+  0%   { color: rgb(244, 31, 134); }
+  50%  { color: rgb(255, 98, 239); }
+  100% { color: rgb(244, 31, 134); }
+}
